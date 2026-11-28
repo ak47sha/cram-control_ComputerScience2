@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "CS2 Project Proposal",
+    "subject": "Computer Science 2",
+    "assessment_type": "Major Project",
+    "due_date": "2026-12-04",
+    "estimated_hours": 3.0,
+    "status": "In Progress"
+  },
+  {
+    "id": 2,
+    "title": "Physics Lab Report #2",
+    "subject": "Physics 1",
+    "assessment_type": "Laboratory Report",
+    "due_date": "2026-11-30",
+    "estimated_hours": 2.5,
+    "status": "Not Started"
+  },
+  {
+    "id": 3,
+    "title": "Math 2B: Compass and Straightedge Construction Project",
+    "subject": "Math 2B",
+    "assessment_type": "Alternative Assessment",
+    "due_date": "2026-11-29",
+    "estimated_hours": 1.5,
+    "status": "In Progress"
+  },
+  {
+    "id": 4,
+    "title": "Long Test Review: Chemical Bonding",
+    "subject": "Chemistry 1",
+    "assessment_type": "Long Test",
+    "due_date": "2026-12-10",
+    "estimated_hours": 5.0,
+    "status": "Not Started"
+  },
+  {
+    "id": 5,
+    "title": "Biology Cell Division Quiz",
+    "subject": "Biology 1",
+    "assessment_type": "Short Quiz",
+    "due_date": "2026-12-01",
+    "estimated_hours": 1.5,
+    "status": "Not Started"
+  },
+  {
+    "id": 6,
+    "title": "English Extemporaneous Speech Delivery",
+    "subject": "English 2",
+    "assessment_type": "Alternative Assessment",
+    "due_date": "2026-12-03",
+    "estimated_hours": 2.0,
+    "status": "In Progress"
+  },
+  {
+    "id": 7,
+    "title": "Social Science: How to Rule the World with Empires",
+    "subject": "Social Science 2",
+    "assessment_type": "Major Project",
+    "due_date": "2026-12-07",
+    "estimated_hours": 5.0,
+    "status": "Not Started"
+  },
+  {
+    "id": 8,
+    "title": "Filipino Sabayang Pagbibigkas",
+    "subject": "Filipino 2",
+    "assessment_type": "Alternative Assessment",
+    "due_date": "2026-11-27",
+    "estimated_hours": 1.0,
+    "status": "Completed"
+  }
+]
