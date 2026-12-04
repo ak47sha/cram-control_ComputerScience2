@@ -20,7 +20,11 @@
 
 The program reads **due dates** and **subject improvement needs** to rank pending coursework using a 4-pillar formula:
 
-\$\$\(\text{Priority Score} = \text{Urgency Score} + \text{Subject Improvement Score} + \text{Grade Weight Score} + \text{Workload Score}\)\[  1. **Urgency Score (Reads `due_date`, Max 100.0):** Calculated as deadlines approach based on the task's due date: \]\(\text{Urgency Score} = \left(\frac{1}{\text{Days Remaining}}\right) \times 40\)\]
+\[\text{Priority Score} = \text{Urgency Score} + \text{Subject Improvement Score} + \text{Grade Weight Score} + \text{Workload Score}\]
+
+1. **Urgency Score (Reads `due_date`, Max 100.0):**  
+   Calculated as deadlines approach based on the task's due date:
+   \[\text{Urgency Score} = \left(\frac{1}{\text{Days Remaining}}\right) \times 40\]
    *(Assignments due on the current day or overdue automatically set Urgency to 100.0).*
 
 2. **Subject Improvement Score (Reads `students.json`):**  
