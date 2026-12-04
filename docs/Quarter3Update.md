@@ -9,3 +9,5 @@ Members:
 Team Members and contribution (since the first quarter)
 
 Update (what feature you did this third quarter)
+
+# NOTE: This update is for the 3rd quarter. Will update after proper instructions.
