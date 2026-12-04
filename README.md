@@ -20,31 +20,41 @@
 
 The program reads **due dates** and **subject improvement needs** to rank pending coursework using a 4-pillar formula:
 
-\[\text{Priority Score} = \text{Urgency Score} + \text{Subject Improvement Score} + \text{Grade Weight Score} + \text{Workload Score}\]
+```math
+\text{Priority Score} = \text{Urgency Score} + \text{Subject Improvement Score} + \text{Grade Weight Score} + \text{Workload Score}
+```
 
 1. **Urgency Score (Reads `due_date`, Max 100.0):**  
    Calculated as deadlines approach based on the task's due date:
-   \[\text{Urgency Score} = \left(\frac{1}{\text{Days Remaining}}\right) \times 40\]
+   ```math
+   \text{Urgency Score} = \left(\frac{1}{\text{Days Remaining}}\right) \times 40
+   ```
    *(Assignments due on the current day or overdue automatically set Urgency to 100.0).*
 
 2. **Subject Improvement Score (Reads `students.json`):**  
    Reads the student's current numeric grade in that subject (PSHS 1.00–5.00 scale, where higher numbers indicate greater improvement needed):
-   \[\text{Subject Improvement Score} = (\text{Subject Grade} - 1.0) \times 10\]
+   ```math
+   \text{Subject Improvement Score} = (\text{Subject Grade} - 1.0) \times 10
+   ```
    *(Subjects needing higher improvement receive an automatic priority boost so weak subjects are addressed early).*
 
 3. **Grade Weight Score (10.0 – 50.0):**  
    Multiplies the background weight of the assessment category by 10:
-   \[\text{Grade Weight Score} = \text{Assessment Weight} \times 10\]
+   ```math
+   \text{Grade Weight Score} = \text{Assessment Weight} \times 10
+   ```
 
 4. **Workload Score:**  
    Factors in labor hours so multi-hour projects are not delayed:
-   \[\text{Workload Score} = \text{Estimated Hours} \times 2\]
+   ```math
+   \text{Workload Score} = \text{Estimated Hours} \times 2
+   ```
 
 ---
 
 ## Assessment Hierarchy & Background Weights
 
-The program maps user-entered `assessment_type` values to specific background weight values (\(1.0\) to \(5.0\)):
+The program maps user-entered `assessment_type` values to specific background weight values (`1.0` to `5.0`):
 
 | Assessment Category | Mapped Weight | Priority Impact |
 | :--- | :---: | :--- |
